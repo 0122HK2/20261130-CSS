@@ -1,0 +1,55 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>ポートフォリオ</title>
+  
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Noto+Serif+JP:wght@200..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+  
+</head>
+
+<body>
+<header>
+  <nav class="l-menu">
+    <label for="l-menu__status"><img src="images/logo.png" alt="MENU" class="l-menu__btn"></label>
+    
+    <div class="l-menu__list">
+      <ul>
+        <li>アーティストとして</li>
+        <li>学歴・コラボレーション</li>
+        <li>ウェブデザイン</li>
+        <li>SNSテンプレート</li>
+        <li>ポスターデザイン</li>
+        <li>お問い合わせ</li>
+      </ul>
+    </div>
+    
+  </nav>
+</header>
+  
+<main>
+  
+  <!-- top -->
+  <section class="p-top">
+    <div class="l-2col">
+      <figure><img src="images/top.png" alt="自画像"></figure>
+      <div class="p-top__body">
+        <h1>角川<br>真美</h1>
+        <p class="p-top__subtitle">グラフィックデザイナー</p>
+        <p>高松を拠点に、デジタルブランディングとビジュアルデザイン専門のグラフィックデザイナーをしています。</p>
+      </div>
+    </div>
+  </section>
+  
+</main>
+<script>
+const mbtn = document.querySelector(".l-menu__btn");
+mbtn.addEventListener("click", function(){
+  document.querySelector(".l-menu").classList.toggle("active");
+});
+</script>
+</body>
+</html>

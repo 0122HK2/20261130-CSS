@@ -1,0 +1,21 @@
+// Scss Document
+
+:root {
+  font-size: 16px;
+  background: #fff;
+  @include getNotoFamily();
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 400;
+}
+
+img {
+  border: none;
+  outline: none;
+}

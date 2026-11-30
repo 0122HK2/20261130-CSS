@@ -1,0 +1,13 @@
+// Scss Document
+
+$ease-in-out-cubic: cubic-bezier(0.645, 0.045, 0.355, 1.0);
+
+@mixin getNotoFamily($type:""){
+  $noto: "Noto Sans JP";
+  
+  @if($type == "serif"){
+    $noto: "Noto Serif JP";
+  }
+  
+  font-family: $noto;
+}

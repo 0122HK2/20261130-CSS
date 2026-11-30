@@ -1,0 +1,41 @@
+// Scss Document
+
+.l-menu {
+  position: fixed;
+  bottom: 76.8px;
+  right: 76.8px;
+  z-index: 100;
+  
+  ul {
+    position: absolute;
+    right: 20px;
+    bottom: 60px;
+    text-align: right;
+  }
+  
+  li {
+    white-space: nowrap;
+    line-height: 60px;
+    
+    position: absolute;
+    right: 0;
+    bottom: -60px;
+    opacity: 0;
+    transition: .3s;
+  }
+  
+  &.active {
+    li {
+      opacity: 1;
+      transition: .5s;
+      
+      $max: 60px * 5;
+      
+      @for $i from 0 to 6 {
+        &:nth-child(#{$i+1}) {
+          bottom: $max - (60px * $i);
+        }
+      }
+    }
+  }
+}

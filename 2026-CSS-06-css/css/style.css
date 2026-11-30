@@ -1,0 +1,128 @@
+/* line 3, ../scss/foundation/_reset.scss */
+:root {
+  font-size: 16px;
+  background: #fff;
+  font-family: "Noto Sans JP";
+}
+
+/* line 9, ../scss/foundation/_reset.scss */
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* line 18, ../scss/foundation/_reset.scss */
+img {
+  border: none;
+  outline: none;
+}
+
+/* line 3, ../scss/layout/_menu.scss */
+.l-menu {
+  position: fixed;
+  bottom: 76.8px;
+  right: 76.8px;
+  z-index: 100;
+}
+/* line 9, ../scss/layout/_menu.scss */
+.l-menu label {
+  position: relative;
+  z-index: 10;
+}
+/* line 14, ../scss/layout/_menu.scss */
+.l-menu #l-menu__status {
+  width: 1px;
+  height: 1px;
+}
+/* line 19, ../scss/layout/_menu.scss */
+.l-menu ul {
+  position: absolute;
+  right: 20px;
+  bottom: 60px;
+  text-align: right;
+  z-index: 0;
+}
+/* line 27, ../scss/layout/_menu.scss */
+.l-menu li {
+  white-space: nowrap;
+  line-height: 60px;
+  position: absolute;
+  right: 0;
+  bottom: -60px;
+  opacity: 0;
+  transition: .3s;
+}
+/* line 38, ../scss/layout/_menu.scss */
+.l-menu:has(#l-menu__status:checked) li {
+  opacity: 1;
+  transition: .5s;
+}
+/* line 45, ../scss/layout/_menu.scss */
+.l-menu:has(#l-menu__status:checked) li:nth-child(1) {
+  bottom: 300px;
+}
+/* line 45, ../scss/layout/_menu.scss */
+.l-menu:has(#l-menu__status:checked) li:nth-child(2) {
+  bottom: 240px;
+}
+/* line 45, ../scss/layout/_menu.scss */
+.l-menu:has(#l-menu__status:checked) li:nth-child(3) {
+  bottom: 180px;
+}
+/* line 45, ../scss/layout/_menu.scss */
+.l-menu:has(#l-menu__status:checked) li:nth-child(4) {
+  bottom: 120px;
+}
+/* line 45, ../scss/layout/_menu.scss */
+.l-menu:has(#l-menu__status:checked) li:nth-child(5) {
+  bottom: 60px;
+}
+/* line 45, ../scss/layout/_menu.scss */
+.l-menu:has(#l-menu__status:checked) li:nth-child(6) {
+  bottom: 0px;
+}
+
+/* line 3, ../scss/project/_top.scss */
+.p-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+}
+/* line 11, ../scss/project/_top.scss */
+.p-top .l-2col {
+  display: flex;
+  align-items: flex-end;
+}
+/* line 15, ../scss/project/_top.scss */
+.p-top figure {
+  width: 100%;
+  margin-right: 20px;
+}
+/* line 19, ../scss/project/_top.scss */
+.p-top figure img {
+  width: 100%;
+  height: auto;
+}
+/* line 25, ../scss/project/_top.scss */
+.p-top .p-top__body {
+  width: 100%;
+}
+/* line 29, ../scss/project/_top.scss */
+.p-top h1 {
+  font-family: "Noto Serif JP";
+  font-size: 7rem;
+  font-weight: 500;
+  line-height: 7rem;
+}
+/* line 35, ../scss/project/_top.scss */
+.p-top p {
+  width: 20vw;
+}
+
+/*# sourceMappingURL=style.css.map */

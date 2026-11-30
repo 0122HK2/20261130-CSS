@@ -1,0 +1,11 @@
+// Scss Document
+
+@mixin getNotoFamily($type:""){
+  $noto: "Noto Sans JP";
+  
+  @if($type == "serif"){
+    $noto: "Noto Serif JP";
+  }
+  
+  font-family: $noto;
+}
